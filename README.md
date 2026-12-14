@@ -2,7 +2,7 @@
 
 ## 窗边夜猫 · 安静呆萌版（原版）
 
-![窗边夜猫安静呆萌版，8 秒锁屏动效](nightcat-quiet-preview.gif)
+[![窗边夜猫安静呆萌版，8 秒锁屏动效](https://github.com/yetiarc/micro-motion-wallpapers/blob/5d381784cbfdf61b6d5ba2adeede94d39b8283cd/nightcat-quiet-preview.gif?raw=true)](https://github.com/yetiarc/micro-motion-wallpapers/blob/5d381784cbfdf61b6d5ba2adeede94d39b8283cd/nightcat-quiet-preview.gif)
 
 [视频版预览](01.mp4) · [作品封面](nightcat-quiet-cover.jpg)
 
